@@ -1,0 +1,36 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background:#212121;
+  margin:0; padding:20px;
+}
+.container{
+  max-width:700px;
+  margin:0 auto;
+  background:#828181;
+  padding:20px;
+  border-radius:8px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.06);
+}
+h1{ margin-top:0; font-size:22px; }
+label{ display:block; margin-top:12px; font-weight:600; }
+textarea, input, select{
+  width:100%;
+  padding:10px;
+  margin-top:6px;
+  border:1px solid #ddd;
+  border-radius:6px;
+  font-size:14px;
+}
+.hidden{ display:none; }
+.buttons{ margin-top:12px; display:flex; gap:8px; }
+button{
+  padding:10px 14px;
+  border:none;
+  background:#2b6cb0;
+  color:#fff;
+  border-radius:6px;
+  cursor:pointer;
+}
+#copyBtn{ background:#4a5568; }
+#messages{ margin-top:10px; color:#b84747; }
+footer{ margin-top:16px; font-size:12px; color:#666; }

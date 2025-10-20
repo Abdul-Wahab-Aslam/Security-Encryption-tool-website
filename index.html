@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Text Encryption Tool</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- CryptoJS CDN for AES -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Web-Based Text Encryption Tool</h1>
+
+    <label for="plain">Plain Text</label>
+    <textarea id="plain" placeholder="Type your text here..."></textarea>
+
+    <label for="algo">Choose Algorithm</label>
+    <select id="algo">
+      <option value="">-- Select --</option>
+      <option value="caesar">Caesar Cipher</option>
+      <option value="base64">Base64</option>
+      <option value="aes">AES (password)</option>
+    </select>
+
+    <div id="passwordRow" class="hidden">
+      <label for="password">Password (for AES)</label>
+      <input id="password" type="password" placeholder="Enter AES passphrase" />
+    </div>
+
+    <div class="buttons">
+      <button id="encryptBtn">Encrypt</button>
+      <button id="decryptBtn">Decrypt</button>
+      <button id="copyBtn">Copy Ciphertext</button>
+    </div>
+
+    <label for="cipher">Ciphertext / Output</label>
+    <textarea id="cipher" readonly placeholder="Result will appear here..."></textarea>
+
+    <div id="messages" class="messages"></div>
+    <footer>Made for class project — supports Caesar, Base64, AES (uses CryptoJS)</footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
